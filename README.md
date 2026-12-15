@@ -8,6 +8,8 @@ Raccolta di progetti di animazione realizzati con Manim Community in risoluzione
 
 I video renderizzati in risoluzione nativa sono disponibili nella sezione [Releases](https://github.com/FedericoArdesi/animazioni-manim/releases).
 
+Per la visione da telefono, ogni release include anche una copia 1080p a 30fps (file che termina con `_telefono.mp4`).
+
 ---
 
 ## Indice dei progetti
@@ -19,6 +21,7 @@ I video renderizzati in risoluzione nativa sono disponibili nella sezione [Relea
 - [Architettura della repository](#architettura-della-repository)
 - [Requisiti e installazione](#requisiti-e-installazione)
 - [Parametri di rendering](#parametri-di-rendering)
+- [Versione per telefono](#versione-per-telefono)
 - [Autore](#autore)
 
 ---
@@ -128,6 +131,16 @@ pip install manim
 | -pqm | 1280x720 | 30 fps | Anteprima intermedia |
 | -pqh | 1920x1080 | 60 fps | Full HD standard |
 | -pqk | 3840x2160 | 60 fps | Master finale 4K |
+
+---
+
+## Versione per telefono
+
+Conversione di un master 4K in una copia compatibile con gli smartphone:
+
+```bash
+ffmpeg -i video.mp4 -vf "scale=1920:-2,fps=30,format=yuv420p" -c:v libx264 -profile:v high -level 4.1 -crf 18 -c:a aac -movflags +faststart video_telefono.mp4
+```
 
 ---
 
