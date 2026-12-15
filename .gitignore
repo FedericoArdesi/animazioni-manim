@@ -19,3 +19,7 @@
 Thumbs.db
 .DS_Store
 desktop.ini
+
+# Log e copie locali
+*.log
+**/backup/

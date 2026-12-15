@@ -15,6 +15,7 @@ I video renderizzati in risoluzione nativa sono disponibili nella sezione [Relea
 - [1. Funzioni goniometriche](#1-funzioni-goniometriche)
 - [2. Dimostrazione angoli notevoli](#2-dimostrazione-angoli-notevoli)
 - [3. Formule di addizione e sottrazione](#3-formule-di-addizione-e-sottrazione)
+- [4. Ciclo di Carnot](#4-ciclo-di-carnot)
 - [Architettura della repository](#architettura-della-repository)
 - [Requisiti e installazione](#requisiti-e-installazione)
 - [Parametri di rendering](#parametri-di-rendering)
@@ -61,6 +62,20 @@ manim -pqk scene_06_somma.py Scene06Somma
 
 ---
 
+## 4. Ciclo di Carnot
+Directory: `carnot-cycle/`
+Download master: [Ciclo_di_Carnot_4K.mp4 (4K 60fps)](https://github.com/FedericoArdesi/animazioni-manim/releases/tag/carnot-cycle-v1.0.0)
+
+Animazione del ciclo di Carnot in quattro scene: introduzione, ciclo sul diagramma p-V con pistone e sorgenti termiche, derivazione del rendimento e rapporto tra i calori scambiati. Le scene sono definite in un unico script e la lista serve per unirle in sequenza.
+
+```bash
+cd carnot-cycle
+manim -qk carnot-cycle.py Scena1Intro Scena2Ciclo Scena3Rendimento Scena4Calori
+ffmpeg -f concat -safe 0 -i lista.txt -c copy Ciclo_di_Carnot_4K.mp4
+```
+
+---
+
 ## Architettura della repository
 
 ```text
@@ -76,9 +91,13 @@ manim -pqk scene_06_somma.py Scene06Somma
 │   ├── lista.txt
 │   └── scena01.py ... scena12_crediti.py
 │
-└── manim-seno-coseno-alpha-piu-meno-beta/
-    ├── palette.py
-    └── scene_01_intro.py ... scene_08_riepilogo.py
+├── manim-seno-coseno-alpha-piu-meno-beta/
+│   ├── palette.py
+│   └── scene_01_intro.py ... scene_08_riepilogo.py
+│
+└── carnot-cycle/
+    ├── carnot-cycle.py
+    └── lista.txt
 ```
 
 ---

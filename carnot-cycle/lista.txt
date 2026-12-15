@@ -1,0 +1,4 @@
+file 'media/videos/carnot-cycle/2160p60/Scena1Intro.mp4'
+file 'media/videos/carnot-cycle/2160p60/Scena2Ciclo.mp4'
+file 'media/videos/carnot-cycle/2160p60/Scena3Rendimento.mp4'
+file 'media/videos/carnot-cycle/2160p60/Scena4Calori.mp4'
