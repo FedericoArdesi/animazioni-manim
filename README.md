@@ -8,7 +8,7 @@ Raccolta di progetti di animazione realizzati con Manim Community in risoluzione
 
 I video renderizzati in risoluzione nativa sono disponibili nella sezione [Releases](https://github.com/FedericoArdesi/animazioni-manim/releases).
 
-Per la visione da telefono, ogni release include anche una copia 1080p a 30fps (file che termina con `_telefono.mp4`).
+Ogni release include anche una versione Full HD (1080p, 30fps), adatta ai dispositivi mobili.
 
 ---
 
@@ -21,14 +21,14 @@ Per la visione da telefono, ogni release include anche una copia 1080p a 30fps (
 - [Architettura della repository](#architettura-della-repository)
 - [Requisiti e installazione](#requisiti-e-installazione)
 - [Parametri di rendering](#parametri-di-rendering)
-- [Versione per telefono](#versione-per-telefono)
+- [Versione Full HD](#versione-full-hd)
 - [Autore](#autore)
 
 ---
 
 ## 1. Funzioni goniometriche
 Directory: `funzioni-goniometriche/`
-Download master: [Goniometria.mp4 (4K 60fps)](https://github.com/FedericoArdesi/animazioni-manim/releases/tag/funzioni-goniometriche-v1.0.0)
+Download master: [Goniometria_4K.mp4 (4K 60fps)](https://github.com/FedericoArdesi/animazioni-manim/releases/tag/funzioni-goniometriche-v1.0.0)
 
 Script a file singolo che visualizza il comportamento delle sei funzioni trigonometriche (seno, coseno, tangente, cotangente, secante e cosecante) collegando la circonferenza goniometrica al corrispondente grafico cartesiano con tracciamento dinamico degli asintoti.
 
@@ -54,7 +54,7 @@ manim -pqk scena01.py Scena01Tesi
 
 ## 3. Formule di addizione e sottrazione
 Directory: `manim-seno-coseno-alpha-piu-meno-beta/`
-Download master: [manim-seno-coseno-alpha-piu-meno-beta.mp4 (4K 60fps)](https://github.com/FedericoArdesi/animazioni-manim/releases/tag/formule-addizione-sottrazione-v1.0.0)
+Download master: [Formule_Addizione_Sottrazione_4K.mp4 (4K 60fps)](https://github.com/FedericoArdesi/animazioni-manim/releases/tag/formule-addizione-sottrazione-v1.0.0)
 
 Progetto strutturato in otto scene che visualizza la derivazione delle formule di addizione e sottrazione tramite rotazione del triangolo unitario e scomposizione delle proiezioni su rettangolo. Fa uso di una palette di colori condivisa.
 
@@ -134,12 +134,12 @@ pip install manim
 
 ---
 
-## Versione per telefono
+## Versione Full HD
 
-Conversione di un master 4K in una copia compatibile con gli smartphone:
+Conversione di un master 4K in una versione 1080p compatibile con i dispositivi mobili:
 
 ```bash
-ffmpeg -i video.mp4 -vf "scale=1920:-2,fps=30,format=yuv420p" -c:v libx264 -profile:v high -level 4.1 -crf 18 -c:a aac -movflags +faststart video_telefono.mp4
+ffmpeg -i video.mp4 -vf "scale=1920:-2,fps=30,format=yuv420p" -c:v libx264 -profile:v high -level 4.1 -crf 18 -c:a aac -movflags +faststart video_1080p.mp4
 ```
 
 ---
